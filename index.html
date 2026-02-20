@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>bookshelf</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div class="container">
+        <div class="section">
+            <h2>Add New Books</h2>
+            <input type="text" placeholder="Enter book title" id="stuf">
+            <button onclick="addfront()">Add to front (unshift)</button>
+            <button onclick="addBack()">Add to back (push)</button>
+        </div>
+
+        <div class="section" id="removes">
+        <h2>Remove books</h2>
+        <button class="remove-btn" onclick="removeFront()"> delete Front (Shift) </button> 
+        <button class="remove-btn" onclick="removeBack()"> delete back (Pop) </button> 
+        </div>
+
+        <div class="section">
+            <h2>Current Book Shelf</h2>
+            <div class="books" id="bookList">
+           </div>
+
+        </div>
+    </div>
+</body>
+</html>
